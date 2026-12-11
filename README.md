@@ -31,3 +31,7 @@ Se incluyen archivos de datos, consultas SQL, modelo de Power BI y documentació
 ## Metodología
 
 Problema → Datos → Preparación → Análisis → Visualización → Conclusiones → Recomendaciones.
+
+## Dashboard de Power BI
+
+![Dashboard de Logística](dashboard%20logistica.png)
